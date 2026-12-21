@@ -46,7 +46,7 @@ widget_disconnect = widgets.Button(
 )
 
 # CCD name/IP 
-EAF_ip = ['192.168.1.141',]
+EAF_ip = ['192.168.1.82',]
 widget_EAF_ip = widgets.Dropdown(options=[(value, i+1) for i, value in enumerate(EAF_ip)], value=1, description='EAF IP:')
 # EAF
 EAF_focuser = EAFpy(host=widget_EAF_ip.label, port=7624) 
