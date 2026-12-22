@@ -1,5 +1,5 @@
 """
-class mast widgets title
+class widgets title
 """
 
 __authors__ = ("Dominique Touzan","ciboulette module")
