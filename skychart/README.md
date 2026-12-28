@@ -1,3 +1,11 @@
+# Client for SkyChart / Cartes du Ciel server.
+
+![skychart](http://img.shields.io/badge/powered%20by-Skychart_/_Carte_du_Ciel-blue.svg?style=flat)
+[![astropy](http://img.shields.io/badge/powered%20by-AstroPy-orange.svg?style=flat)](http://www.astropy.org/) 
+[![indilib](http://img.shields.io/badge/powered%20by-Indilib-orange.svg?style=flat)](http://www.indilib.org)
+
+# Examples
+# Help
 |Commande CDC|Paramètres|Commentaires ou équivalent Interface Utilisateur|Commande python|
 | :--- | :--- | :--- | :--- |
 |||Import module|from ciboulette.skychart import compoments|
