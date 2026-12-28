@@ -1,6 +1,7 @@
 |Commande CDC|Paramètres|Commentaires ou équivalent Interface Utilisateur|Commande python|
 | :--- | :--- | :--- | :--- |
-|||Nouvel objet|from ciboulette.skychart import compoments cmd = compoments.compoment()|
+|||Import module|from ciboulette.skychart import compoments|
+|||Nouvel objet|cmd = compoments.compoment()|
 |NEWCHART|nom_carte|Fichier > Nouvelle Carte|cmd.newchart('chartname')|
 |CLOSECHART|nom_carte|Fichier > Fermer la Carte|cmd.closechart('chartname')|
 |SELECTCHART|nom_carte|Fenêtre > nom_carte|cmd.selectchart('chartname')|
