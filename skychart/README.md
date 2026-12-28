@@ -81,7 +81,7 @@
 |SETCONSTBOUNDARY|ON/OFF|Configuration > Configuration du programme > Affichage > Lignes - Limites des Constellations|cmd.setconstboundaryon() cmd.setconstboundaryoff()|
 |RESIZE|largeur hauteur|Dimensionne la carte|cmd.resize(width, height)|
 |GETRISESET||Heure de lever/transit/coucher pour l'objet sélectionné|cmd.getriseset()|
-|MOVESCOPE|RA Dec [00.00]|Déplace le curseur du télescope aux coordonnée. RA en heures décimale.|movescope('00.00 00.00')|
+|MOVESCOPE|RA Dec [00.00]|Déplace le curseur du télescope aux coordonnée. RA en heures décimale.|cmd.movescope('00.00 00.00')|
 |MOVESCOPEH|HourAngle Dec [00.00]|Comme MOVESCOPE mais avec l'angle horaire plutôt que l’ascension droite. Angle horaire en heures décimale|None|
 |IDCENTER||Identifie l'objet au centre de la carte|cmd.idcenter()|
 |IDSCOPE||Identifie l'objet à la position du télescope|cmd.idscope()|
