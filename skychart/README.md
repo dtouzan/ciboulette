@@ -39,14 +39,14 @@
 |ZOOM-MOVE||Clic droit > Centrer et Zoom -|cmd.zoomdown()|
 |ROT+||Carte > Tranformation > Rotation à droite|cmd.rotright()|
 |ROT-||Carte > Tranformation > Rotation à gauche|cmd.rotleft()|
-|SETEQGRID|ON/OFF|Carte > Lignes/Grilles Ajouter la grille équatoriale|cmd.seteqgridon() cmd.seteqgridoff()|
-|SETGRID|ON/OFF|Carte > Lignes/Grilles Voir les grilles de coordonnées|cmd.setgirdon() cmd.setgridoff()|
-|SETSTARMODE|0/1/2|Configuration > Mode d'affichage > Affichage des étoiles|cmd.setstarmodeligne() cmd.setstarmodephotographic() cmd.setstarmodeparametric()|
-|SETNEBMODE|0/1|Configuration > Mode d'affichage > 1Affichage des nébuleuses|cmd.setnebmodeon() cmd.setnebmodeoff()|
-|SETAUTOSKY|ON/OFF|Configuration > Configuration du programme > Affichage > Voir la couleur du ciel|cmd.setautoskyon() cmd.setautoskyoff()|
+|SETEQGRID|ON/OFF|Carte > Lignes/Grilles Ajouter la grille équatoriale|cmd.seteqgridon()<br>cmd.seteqgridoff()|
+|SETGRID|ON/OFF|Carte > Lignes/Grilles Voir les grilles de coordonnées|cmd.setgirdon()<br>cmd.setgridoff()|
+|SETSTARMODE|0/1/2|Configuration > Mode d'affichage > Affichage des étoiles|cmd.setstarmodeligne()<br>cmd.setstarmodephotographic()<br>cmd.setstarmodeparametric()|
+|SETNEBMODE|0/1|Configuration > Mode d'affichage > 1Affichage des nébuleuses|cmd.setnebmodeon()<br>cmd.setnebmodeoff()|
+|SETAUTOSKY|ON/OFF|Configuration > Configuration du programme > Affichage > Voir la couleur du ciel|cmd.setautoskyon()<br>cmd.setautoskyoff()|
 |UNDO||Edition > Défaire|cmd.undo()|
 |REDO||Edition > Refaire|cmd.redo()|
-|SETPROJ|ALTAZ/EQUAT/GALACTIC/ECLIPTIC|Carte > Système de coordonnées|cmd.projaltaz() cmd.projequat() cmd.projgalatic() cmd.projecliptic()|
+|SETPROJ|ALTAZ/EQUAT/GALACTIC/ECLIPTIC|Carte > Système de coordonnées|cmd.projaltaz()<br>cmd.projequat()<br>cmd.projgalatic()<br>cmd.projecliptic()|
 |SETFOV|00d00m00s or 00.00|Icône  (champ de vision) ou Icône  (Barre principale)|cmd.setfov('00h00m00s')|
 |SETRA|RA:00h00m00s ou 00.00|Icône  (Coordonnées AD)|cmd.setra(('00h00m00s')|
 |SETDEC|DEC:+00d00m00s ou 00.00|Icône  (Coordonnées DEC)|cmd.setdec(('00d00m00s')|
@@ -74,28 +74,28 @@
 |GETDATE|||cmd.getdate()|
 |GETOBS|LAT:+00d00m00sLON:+000d00m00s ALT:000mOBS:name|Attention que la longitude est négative vers l'Est. Dans de nombreux cas, vous devez changer le signe de longitude.|cmd.getobs()|
 |SETDATE|yyyy-mm-ddThh:mm:ss or “yyyy-mm-dd hh:mm:ss”|Configuration > Date/Heure|cmd.setdate('yyyy-mm-ddThh:mm:s')|
-|SETTZ|Etc/GMT|Configuration > Observatoire (Zone horaire du pays)|cmd.settz('Etc/GMT') cmd.settzutc()|
+|SETTZ|Etc/GMT|Configuration > Observatoire (Zone horaire du pays)|cmd.settz('Etc/GMT')<br>cmd.settzutc()|
 |GETTZ|||cmd.gettz()|
-|SETGRIDNUM|ON/OFF|Configuration > Configuration du programme > Affichage > Lignes - Voir les labels de grille|cmd.setgridnumon() cmd.setgridnumoff()|
-|SETCONSTLINE|ON/OFF|Configuration > Configuration du programme > Affichage > Lignes - Figure des constellations|cmd.setconstlineon() cmd.setconstlineoff()|
-|SETCONSTBOUNDARY|ON/OFF|Configuration > Configuration du programme > Affichage > Lignes - Limites des Constellations|cmd.setconstboundaryon() cmd.setconstboundaryoff()|
+|SETGRIDNUM|ON/OFF|Configuration > Configuration du programme > Affichage > Lignes - Voir les labels de grille|cmd.setgridnumon()<br>cmd.setgridnumoff()|
+|SETCONSTLINE|ON/OFF|Configuration > Configuration du programme > Affichage > Lignes - Figure des constellations|cmd.setconstlineon()<br>cmd.setconstlineoff()|
+|SETCONSTBOUNDARY|ON/OFF|Configuration > Configuration du programme > Affichage > Lignes - Limites des Constellations|cmd.setconstboundaryon()<br>cmd.setconstboundaryoff()|
 |RESIZE|largeur hauteur|Dimensionne la carte|cmd.resize(width, height)|
 |GETRISESET||Heure de lever/transit/coucher pour l'objet sélectionné|cmd.getriseset()|
 |MOVESCOPE|RA Dec [00.00]|Déplace le curseur du télescope aux coordonnée. RA en heures décimale.|cmd.movescope('00.00 00.00')|
 |MOVESCOPEH|HourAngle Dec [00.00]|Comme MOVESCOPE mais avec l'angle horaire plutôt que l’ascension droite. Angle horaire en heures décimale|None|
 |IDCENTER||Identifie l'objet au centre de la carte|cmd.idcenter()|
 |IDSCOPE||Identifie l'objet à la position du télescope|cmd.idscope()|
-|SHOWPICTURE|ON/OFF|Carte → Voir les objets → Voir les images|cmd.showpictureon() cmd.showpictureoff()|
-|SHOWBGIMAGE|ON/OFF|Affiche l'image d'arrière plan|cmd.showbgimageon() cmd.showbgimageoff()|
+|SHOWPICTURE|ON/OFF|Carte → Voir les objets → Voir les images|cmd.showpictureon()<br>cmd.showpictureoff()|
+|SHOWBGIMAGE|ON/OFF|Affiche l'image d'arrière plan|cmd.showbgimageon()<br>cmd.showbgimageoff()|
 |LOADBGIMAGE|fits_filename|Charge une nouvelle image FITS, force la mise a jour de l'image si le nom est le même.|None|
 |LOADCIRCLE|nom_fichier|Charge une liste de marqueur, comme clic droit - Cercle du chercheur - Charge depuis un fichier|None|
 |SETCIRCLE|num diametre rotation offset|Défini un cercle du chercheur, comme Configuration - Affichage - Cercle du chercheur|cmd.setcircle('number diameter angle offset')|
 |SETRECTANGLE|num largeur hauteur rotation offset|Défini un rectangle du chercheur, comme Configuration - Affichage - Rectangle du chercheur|cmd.setrectangle('number width height angle offset')|
 |SHOWCIRCLE|num_list|Liste séparée par des virgules de cercle a afficher 1,2,…,10|cmd.showcircle('number_list')|
 |SHOWRECTANGLE|num_list|Liste séparée par des virgules de rectangle a afficher 1,2,…,10|cmd.showrectangle('number_list')|
-|MARKCENTER|ON/OFF|Marque le centre de la carte avec un cercle, comme Voir les marques|cmd.markcenteron() cmd.markcenteroff()|
+|MARKCENTER|ON/OFF|Marque le centre de la carte avec un cercle, comme Voir les marques|cmd.markcenteron()<br>cmd.markcenteroff()|
 |GETSCOPERADEC||Retourne les coordonnées du télescope.|cmd.getscoperadec()|
-|TRACKTELESCOPE|ON/OFF|Comme le menu Télescope / Suit le télescope.|cmd.tracktelescopeon() cmd.tracktelescopeoff()|
+|TRACKTELESCOPE|ON/OFF|Comme le menu Télescope / Suit le télescope.|cmd.tracktelescopeon()<br>cmd.tracktelescopeoff()|
 |CONNECTINDI||Connecte le télescope INDI configuré.|cmd.connectindi()|
 |DISCONNECTINDI||Déconnecte le télescope INDI.|cmd.disconnectindi()|
 |SLEWINDI|RAhr Dec [décimal]|Déplace le télescope INDI aux coordonnées spécifiées.|cmd.slewindi('RAhr Dec ')|
@@ -116,12 +116,12 @@
 |OBSLISTTRANSITLIMIT|[hours]||None|
 |OBSLISTTRANSITSIDE|EAST/WEST/BOTH||None|
 |GETSCOPERATES||Retourne une liste des vitesses supportée par le télescope|cmd.getscoperates()|
-|SCOPEMOVEAXIS|axe(0/1) vitesse|Déplace le télescope le long de (axe) à la (vitesse)|cmd.scopemoveaxisra('speed') cmd.scopemoveaxisdec('speed')|
+|SCOPEMOVEAXIS|axe(0/1) vitesse|Déplace le télescope le long de (axe) à la (vitesse)|cmd.scopemoveaxisra('speed')<br>cmd.scopemoveaxisdec('speed')|
 |SETSCOPEREFRESHRATE|delay [ms]|Rafraîchir la position du télescope chaque (delay) [ms]|None|
-|PLANISPHEREDATE|ON/OFF|Afficher ou masquer l'échelle de date de la planisphère|cmd.planisheredateon() cmd.planisheredateoff()|
-|PLANISPHERETIME|ON/OFF|Afficher ou masquer l'échelle d'heure de la planisphère|cmd.planisheretimeon() cmd.planisheretimeoff()|
+|PLANISPHEREDATE|ON/OFF|Afficher ou masquer l'échelle de date de la planisphère|cmd.planisheredateon()<br>cmd.planisheredateoff()|
+|PLANISPHERETIME|ON/OFF|Afficher ou masquer l'échelle d'heure de la planisphère|cmd.planisheretimeon()<br>cmd.planisheretimeoff()|
 |SETFOVPROJECTION|fov_number HAI/MER/CAR/ARC/TAN/SIN|Définir la projection pour le champ fov_number|None|
-|SHOWONLYMERIDIAN|ON/OFF|Afficher uniquement le méridien au lieu de la grille complète|cmd.showonlymeridianon() cmd.showonlymeridianoff()|
-|SHOWALWAYSMERIDIAN|ON/OFF|Afficher le méridien pour toutes les projections|cmd.showalwaysmeridianon() cmd.showalwaysmeridianoff()|
+|SHOWONLYMERIDIAN|ON/OFF|Afficher uniquement le méridien au lieu de la grille complète|cmd.showonlymeridianon()<br>cmd.showonlymeridianoff()|
+|SHOWALWAYSMERIDIAN|ON/OFF|Afficher le méridien pour toutes les projections|cmd.showalwaysmeridianon()<br>cmd.showalwaysmeridianoff()|
 |CLEANUPMAP||Supprime toute les sélections et redessine la carte|cmd.cleanupmap()|
 |GETCHARTEQSYS||Retourne le système équatorial courant, Date or J2000, B1950,|cmd.getchartaqeqsys()|
