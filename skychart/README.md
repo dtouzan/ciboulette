@@ -106,14 +106,14 @@
 |TRACKTELESCOPE|ON/OFF|Comme le menu Télescope / Suit le télescope.|cmd.tracktelescopeon()<br>cmd.tracktelescopeoff()|
 |CONNECTINDI||Connecte le télescope INDI configuré.|cmd.connectindi()|
 |DISCONNECTINDI||Déconnecte le télescope INDI.|cmd.disconnectindi()|
-|SLEWINDI|RAhr Dec [décimal]|Déplace le télescope INDI aux coordonnées spécifiées.|cmd.slewindi('RAhr Dec ')|
+|SLEWINDI|RAhr Dec [décimal]|Déplace le télescope INDI aux coordonnées spécifiées.|cmd.slewindi('RAhr Dec')|
 |ABORTSLEWINDI||Abandon de la commande de déplacement en cours.|cmd.abortslewindi()|
-|SYNCINDI|RAhr Dec [décimal]|Sync du télescope INDI aux coordonnées spécifiées.|cmd.syncindi('RAhr Dec ')|
+|SYNCINDI|RAhr Dec [décimal]|Sync du télescope INDI aux coordonnées spécifiées.|cmd.syncindi('RAhr Dec')|
 |CONNECTTELESCOPE||Connecte le télescope par défaut.|cmd.connecttelescope()|
 |DISCONNECTTELESCOPE||Déconnecte le télescope par défaut.|cmd.disconnecttelescope()|
-|SLEW|RAhr Dec [in decimal]|Déplace le télescope par défaut aux coordonnées spécifiées.|cmd.slew('RAhr Dec ')|
+|SLEW|RAhr Dec [in decimal]|Déplace le télescope par défaut aux coordonnées spécifiées.|cmd.slew('RAhr Dec')|
 |ABORTSLEW||Abandon de la commande de déplacement en cours.|cmd.abortslew()|
-|SYNC|RAhr Dec [in decimal]|Sync du télescope par défaut aux coordonnées spécifiées.|cmd.sync('RAhr Dec ')|
+|SYNC|RAhr Dec [in decimal]|Sync du télescope par défaut aux coordonnées spécifiées.|cmd.sync('RAhr Dec')|
 |OBSLISTLOAD|list_file_name||None|
 |OBSLISTFIRST|||None|
 |OBSLISTLAST|||None|
