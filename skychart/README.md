@@ -5,6 +5,40 @@
 [![indilib](http://img.shields.io/badge/powered%20by-Indilib-orange.svg?style=flat)](http://www.indilib.org)
 
 # Examples
+```python
+from ciboulette.skychart import compoments
+
+# Create cmd
+cmd = compoments.compoment()
+
+# Get observatory
+cmd.getobs()
+print(cmd.data)
+OK! LAT:+49d35m00sLON:-00d21m00sALT:100mOBS:France/Telescope
+
+# Get MSG box
+cmd.getmsgbox()
+print(cmd.data)
+OK! AD: 04h08m18.46s DE:+61°52'13.9"  Cat: C* UV Cam   Magnitude:  1.00   20.0 x 20.0 '
+Circumpolaire   Culmination: 22h33m40s  AHL:  -6h20m
+
+# Get COORD box 
+cmd.getcoordbox()
+print(cmd.data)
+OK! Az:+00°25'05" Alt:-02°08'55" 
+AD:  9h46m00.7s DE:+37°37'52" AHL:-11h58m
+
+# Get INFO box
+cmd.getinfobox()
+print(cmd.data)
+OK! Coord. Alt/Az STG Apparente Telescope 2026-12-29 16h16m21s (CET) Mag :5.5/9.5,0.5' Champ :+234°05'03"
+
+# All Sky
+cmd.allsky()
+![allsky](allsky.png?raw=true "allsky.png")
+
+
+```
 # Help
 |Commande CDC|Paramètres|Commentaires ou équivalent Interface Utilisateur|Commande python|
 | :--- | :--- | :--- | :--- |
