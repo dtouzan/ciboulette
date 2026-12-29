@@ -47,7 +47,7 @@
 |ZOOM-MOVE||Clic droit > Centrer et Zoom -|cmd.zoomdown()|
 |ROT+||Carte > Tranformation > Rotation à droite|cmd.rotright()|
 |ROT-||Carte > Tranformation > Rotation à gauche|cmd.rotleft()|
-|SETEQGRID|ON/OFF|Carte > Ligneincindi/Grilles Ajouter la grille équatoriale|cmd.seteqgridon()<br>cmd.seteqgridoff()|
+|SETEQGRID|ON/OFF|Carte > Lignes/Grilles Ajouter la grille équatoriale|cmd.seteqgridon()<br>cmd.seteqgridoff()|
 |SETGRID|ON/OFF|Carte > Lignes/Grilles Voir les grilles de coordonnées|cmd.setgirdon()<br>cmd.setgridoff()|
 |SETSTARMODE|0/1/2|Configuration > Mode d'affichage > Affichage des étoiles|cmd.setstarmodeligne()<br>cmd.setstarmodephotographic()<br>cmd.setstarmodeparametric()|
 |SETNEBMODE|0/1|Configuration > Mode d'affichage > 1Affichage des nébuleuses|cmd.setnebmodeon()<br>cmd.setnebmodeoff()|
