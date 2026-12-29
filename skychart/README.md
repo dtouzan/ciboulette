@@ -33,7 +33,7 @@ cmd.getinfobox()
 print(cmd.data)
 OK! Coord. Alt/Az STG Apparente Telescope 2026-12-29 16h16m21s (CET) Mag :5.5/9.5,0.5' Champ :+234°05'03"
 
-3 Get selected object
+# Get selected object
 cmd.getselectedobject()
 print(cmd.data)
 OK!  02h24m20.33s	+57°15'13.7"	 OC	NGC 884          	__m:     	Dim: 18.2 x 18.2 '	Flag:v 	Num. stars:00777	Dist:2940.0	Ex. colour:0.56	Age:7.1	pmRA:-2.29	pmDE:-0.63	rv:-42.64	Fe/H:-0.3		Equinox:now
