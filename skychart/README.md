@@ -35,10 +35,11 @@ OK! Coord. Alt/Az STG Apparente Telescope 2026-12-29 16h16m21s (CET) Mag :5.5/9.
 
 # All Sky
 cmd.allsky()
+```
 ![allsky](allsky.png?raw=true "allsky.png")
 
 
-```
+
 # Help
 |Commande CDC|Paramètres|Commentaires ou équivalent Interface Utilisateur|Commande python|
 | :--- | :--- | :--- | :--- |
