@@ -8,7 +8,7 @@ __copyright__ = "MIT"
 __date__ = "2026-12-21"
 __version__= "1.0.0"
 
-class create:
+class createline:
     """
     For create line to HDR file
     """
